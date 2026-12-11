@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Channel Landing Page",
+  "description": "High-converting Telegram channel landing page with direct invite link and Meta Pixel conversion tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
